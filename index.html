@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b5121b">
+  <title>Private Ambulance Service | 24/7 Ambulance & Patient Transport in Pakistan</title>
+  <meta name="description" content="Private Ambulance Service providing 24/7 ambulance and patient transportation across Pakistan, including Islamabad, Rawalpindi and Mianwali. Call or WhatsApp for assistance.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="">
+  <meta property="og:title" content="Private Ambulance Service | 24/7 Ambulance Service">
+  <meta property="og:description" content="24/7 private ambulance and patient transfer services across Pakistan. Call or WhatsApp for assistance.">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --red: #b5121b;
+      --red-dark: #850d14;
+      --ink: #17212b;
+      --muted: #64717d;
+      --light: #f5f7f9;
+      --white: #fff;
+      --line: #e5e9ed;
+      --green: #16864a;
+      --shadow: 0 14px 40px rgba(20, 30, 40, .09);
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .container { width: min(1140px, calc(100% - 36px)); margin: 0 auto; }
+    .topbar { background: #202a34; color: #fff; font-size: 13px; padding: 8px 0; }
+    .topbar-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    header {
+      position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--line); backdrop-filter: blur(10px);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 11px; min-width: 220px; }
+    .brand-mark {
+      width: 46px; height: 46px; display: grid; place-items: center; color: #fff;
+      background: var(--red); border-radius: 14px; font-size: 23px; font-weight: 900;
+      box-shadow: 0 7px 18px rgba(181,18,27,.22);
+    }
+    .brand-name { font-weight: 900; font-size: 16px; line-height: 1.2; letter-spacing: .2px; }
+    .brand-name small { display: block; color: var(--muted); font-size: 10px; letter-spacing: 1.5px; margin-top: 4px; }
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 13px; font-weight: 700; }
+    .nav-links a:hover { color: var(--red); }
+    .nav-cta { background: var(--red); color: #fff !important; padding: 11px 16px; border-radius: 999px; }
+    .menu-toggle { display: none; border: 1px solid var(--line); background: #fff; border-radius: 10px; padding: 9px 12px; font-size: 20px; }
+    .hero {
+      color: #fff; overflow: hidden; position: relative;
+      background: radial-gradient(circle at 82% 20%, rgba(255,255,255,.16), transparent 25%),
+                  linear-gradient(120deg, #780b12 0%, #b5121b 55%, #d62a32 100%);
+      padding: 76px 0 68px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.1); padding: 7px 13px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: .7px; }
+    .eyebrow i { width: 8px; height: 8px; background: #76efaa; border-radius: 50%; display: inline-block; }
+    h1 { font-size: clamp(36px, 5vw, 58px); line-height: 1.08; margin: 20px 0 18px; letter-spacing: -1.7px; }
+    .hero p { max-width: 610px; color: rgba(255,255,255,.88); font-size: 17px; margin: 0 0 27px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 14px 21px; border-radius: 999px; font-weight: 800; font-size: 14px; transition: .2s; border: 2px solid transparent; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-white { background: #fff; color: var(--red); }
+    .btn-outline { color: #fff; border-color: rgba(255,255,255,.65); }
+    .hero-visual {
+      min-height: 330px; border: 1px solid rgba(255,255,255,.25); border-radius: 28px;
+      background: linear-gradient(145deg, rgba(255,255,255,.18), rgba(255,255,255,.06));
+      display: flex; align-items: center; justify-content: center; padding: 28px; position: relative;
+    }
+    .ambulance-art { width: 100%; max-width: 430px; text-align: center; }
+    .ambulance-art .cross { font-size: 86px; line-height: 1; filter: drop-shadow(0 12px 18px rgba(0,0,0,.15)); }
+    .ambulance-art strong { display: block; font-size: 19px; margin-top: 15px; }
+    .ambulance-art span { color: rgba(255,255,255,.8); font-size: 13px; }
+    .contact-strip { margin-top: -1px; background: #fff; position: relative; }
+    .contact-card {
+      transform: translateY(-24px); background: #fff; border: 1px solid var(--line);
+      box-shadow: var(--shadow); border-radius: 18px; padding: 22px 25px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+    }
+    .contact-card h2 { margin: 0; font-size: 19px; }
+    .contact-card p { margin: 3px 0 0; color: var(--muted); font-size: 13px; }
+    .contact-number { font-size: 22px; font-weight: 900; color: var(--red); letter-spacing: .5px; }
+    .contact-buttons { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-red { background: var(--red); color: #fff; }
+    .btn-green { background: var(--green); color: #fff; }
+    section { padding: 76px 0; scroll-margin-top: 88px; }
+    .section-head { max-width: 700px; margin: 0 auto 38px; text-align: center; }
+    .kicker { color: var(--red); text-transform: uppercase; letter-spacing: 1.8px; font-size: 11px; font-weight: 900; }
+    h2.section-title { font-size: clamp(28px, 3.5vw, 39px); line-height: 1.2; margin: 9px 0 12px; letter-spacing: -.7px; }
+    .section-head p { color: var(--muted); margin: 0; }
+    .soft { background: var(--light); }
+    .facility-grid, .service-grid, .vehicle-grid, .office-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .feature, .service, .vehicle, .office, .about-card {
+      background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 25px;
+      box-shadow: 0 6px 22px rgba(20,30,40,.035);
+    }
+    .feature-icon { width: 48px; height: 48px; display: grid; place-items: center; background: #fff0f1; color: var(--red); border-radius: 14px; font-size: 23px; margin-bottom: 15px; }
+    .feature h3, .service h3, .vehicle h3, .office h3 { margin: 0 0 7px; font-size: 18px; }
+    .feature p, .service p, .vehicle p, .office p { margin: 0; color: var(--muted); font-size: 14px; }
+    .service { border-top: 4px solid var(--red); }
+    .service .number { color: #e6a3a6; font-size: 13px; font-weight: 900; margin-bottom: 10px; }
+    .vehicle-photo {
+      height: 190px; border-radius: 14px; margin: -5px -5px 18px; background: #f1f3f5;
+      border: 1px dashed #cbd2d9; display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 20px; color: #6d7882;
+    }
+    .vehicle-photo span { display: block; font-size: 42px; margin-bottom: 7px; }
+    .vehicle-photo small { display: block; font-size: 12px; }
+    .coverage {
+      background: linear-gradient(120deg, #202a34, #344454); color: #fff; border-radius: 26px;
+      padding: 34px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+    }
+    .coverage h2 { font-size: 27px; line-height: 1.2; margin: 0 0 8px; }
+    .coverage p { color: rgba(255,255,255,.75); margin: 0; max-width: 650px; }
+    .city-pills { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; }
+    .city-pills span { border: 1px solid rgba(255,255,255,.28); border-radius: 999px; padding: 7px 12px; font-size: 12px; font-weight: 700; }
+    .office { position: relative; }
+    .office-tag { color: var(--red); font-size: 11px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; }
+    .office h3 { margin-top: 8px; }
+    .office-note { margin-top: 12px !important; font-size: 12px !important; }
+    .about-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; align-items: center; }
+    .about-layout h2 { font-size: clamp(29px, 4vw, 42px); line-height: 1.15; margin: 10px 0 17px; }
+    .about-layout p { color: var(--muted); }
+    .about-points { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 22px; }
+    .about-points div { background: #fff5f5; border-radius: 12px; padding: 13px; font-weight: 800; font-size: 13px; }
+    .about-card { background: var(--red); color: #fff; padding: 34px; }
+    .about-card .big { font-size: 45px; font-weight: 900; line-height: 1; }
+    .about-card p { color: rgba(255,255,255,.85); }
+    .final-cta { background: #fff5f5; text-align: center; padding: 58px 20px; }
+    .final-cta h2 { font-size: clamp(27px, 4vw, 38px); margin: 0 0 10px; }
+    .final-cta p { color: var(--muted); margin: 0 0 22px; }
+    footer { background: #17212b; color: #fff; padding: 30px 0; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+    footer p { margin: 5px 0 0; color: #aeb8c1; font-size: 12px; }
+    .footer-links { display: flex; gap: 17px; flex-wrap: wrap; font-size: 12px; color: #d9e0e6; }
+    .floating-contact { position: fixed; right: 18px; bottom: 18px; z-index: 30; display: flex; flex-direction: column; gap: 9px; }
+    .floating-contact a { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 22px; box-shadow: 0 7px 22px rgba(0,0,0,.2); }
+    .floating-call { background: var(--red); }
+    .floating-wa { background: var(--green); }
+    @media (max-width: 900px) {
+      .nav-links { gap: 12px; font-size: 12px; }
+      .hero-grid { gap: 25px; }
+      .facility-grid, .service-grid, .vehicle-grid, .office-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 700px) {
+      .topbar-inner { justify-content: center; text-align: center; }
+      .nav { min-height: 68px; }
+      .menu-toggle { display: block; }
+      .nav-links {
+        display: none; position: absolute; top: 68px; left: 0; right: 0; background: #fff;
+        padding: 17px 22px 22px; border-bottom: 1px solid var(--line); box-shadow: var(--shadow);
+        flex-direction: column; align-items: stretch; gap: 0;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 11px 4px; }
+      .nav-links .nav-cta { text-align: center; margin-top: 7px; }
+      .hero { padding: 55px 0 48px; }
+      .hero-grid, .about-layout { grid-template-columns: 1fr; }
+      .hero-visual { min-height: 220px; }
+      .ambulance-art .cross { font-size: 62px; }
+      section { padding: 58px 0; }
+      .contact-card { transform: translateY(-15px); padding: 20px; }
+      .contact-card > div { width: 100%; }
+      .contact-buttons .btn { flex: 1; }
+      .facility-grid, .service-grid, .vehicle-grid, .office-grid { grid-template-columns: 1fr; }
+      .coverage { padding: 26px; }
+      .about-points { grid-template-columns: 1fr 1fr; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Private Ambulance Service",
+    "description": "24/7 private ambulance and patient transportation services across Pakistan.",
+    "telephone": "+923041936637",
+    "areaServed": ["Islamabad", "Rawalpindi", "Mianwali", "Pakistan"],
+    "availableLanguage": ["English", "Urdu"]
+  }
+  </script>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>24/7 Private Ambulance & Patient Transport</span>
+      <span>Service coverage across Pakistan</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Private Ambulance Service home">
+        <span class="brand-mark">✚</span>
+        <span class="brand-name">PRIVATE AMBULANCE SERVICE<small>24/7 PATIENT TRANSPORT</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#contact" onclick="closeMenu()">Contact Us</a>
+        <a href="#facilities" onclick="closeMenu()">Medical Facilities</a>
+        <a href="#services" onclick="closeMenu()">Our Services</a>
+        <a href="#ambulances" onclick="closeMenu()">Our Ambulances</a>
+        <a href="#offices" onclick="closeMenu()">Head Offices</a>
+        <a href="#about" onclick="closeMenu()">About Us</a>
+        <a class="nav-cta" href="tel:+923041936637">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><i></i> AVAILABLE 24 HOURS · 7 DAYS</span>
+          <h1>Private Ambulance Service Across Pakistan</h1>
+          <p>Professional private ambulance and patient transportation support for local and long-distance journeys. Contact our team for ambulance availability and assistance.</p>
+          <div class="hero-actions">
+            <a class="btn btn-white" href="tel:+923041936637">☎ Call 0304-1936637</a>
+            <a class="btn btn-outline" href="https://wa.me/923041936637" target="_blank" rel="noopener">WhatsApp Us ↗</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Private ambulance service graphic">
+          <div class="ambulance-art">
+            <div class="cross">🚑</div>
+            <strong>AMBULANCE SERVICE</strong>
+            <span>Islamabad · Rawalpindi · Mianwali · All Pakistan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact is intentionally placed immediately after the Home/Hero section. -->
+    <div class="contact-strip" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <h2>Contact Us – We're Available 24/7</h2>
+            <p>For ambulance bookings and patient transfers, call or WhatsApp:</p>
+            <div class="contact-number">0304-1936637</div>
+          </div>
+          <div class="contact-buttons">
+            <a class="btn btn-red" href="tel:+923041936637">☎ Call Now</a>
+            <a class="btn btn-green" href="https://wa.me/923041936637" target="_blank" rel="noopener">WhatsApp Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="facilities">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Medical Facilities</span>
+          <h2 class="section-title">Ambulance Facilities</h2>
+          <p>Ambulance options and medical support can be discussed with our team when you call. Please confirm the required facility and availability before booking.</p>
+        </div>
+        <div class="facility-grid">
+          <article class="feature"><div class="feature-icon">✚</div><h3>ICU Ambulance</h3><p>ICU ambulance option for patients who require supported medical transportation, subject to availability.</p></article>
+          <article class="feature"><div class="feature-icon">♡</div><h3>Ventilator Support</h3><p>Ventilator-equipped ambulance availability can be confirmed when arranging the transfer.</p></article>
+          <article class="feature"><div class="feature-icon">◉</div><h3>Oxygen Facility</h3><p>Oxygen facility options for patient transportation. Share the patient's requirements when calling.</p></article>
+          <article class="feature"><div class="feature-icon">❄</div><h3>AC Ambulance</h3><p>Air-conditioned ambulance option for patient comfort during travel, subject to availability.</p></article>
+          <article class="feature"><div class="feature-icon">☼</div><h3>Non-AC Ambulance</h3><p>Non-AC ambulance option for local and outstation patient transfers.</p></article>
+          <article class="feature"><div class="feature-icon">＋</div><h3>Patient Care Transport</h3><p>Tell us about the patient's condition and journey so we can discuss a suitable ambulance option.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Our Services</span>
+          <h2 class="section-title">Patient Transportation Services</h2>
+          <p>Private ambulance transportation for planned transfers and travel between cities across Pakistan.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service"><div class="number">SERVICE 01</div><h3>Local Patient Transfer</h3><p>Ambulance transportation within the city, subject to vehicle and team availability.</p></article>
+          <article class="service"><div class="number">SERVICE 02</div><h3>Long-Distance Transfer</h3><p>Patient transfers between cities and destinations across Pakistan.</p></article>
+          <article class="service"><div class="number">SERVICE 03</div><h3>Hospital-to-Hospital</h3><p>Private ambulance arrangements for transfers between hospitals or medical facilities.</p></article>
+          <article class="service"><div class="number">SERVICE 04</div><h3>Hospital-to-Home</h3><p>Patient transportation from a hospital to home or another requested destination.</p></article>
+          <article class="service"><div class="number">SERVICE 05</div><h3>Intercity Ambulance</h3><p>Travel coordination for journeys from Islamabad, Rawalpindi, Mianwali and other cities.</p></article>
+          <article class="service"><div class="number">SERVICE 06</div><h3>Ambulance Booking Support</h3><p>Call or WhatsApp with your pickup point, destination and patient requirements.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ambulances">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Our Ambulances</span>
+          <h2 class="section-title">Small & Large Ambulance Options</h2>
+          <p>We can help you check which vehicle type is suitable for your journey. Actual vehicle allocation depends on availability and patient needs.</p>
+        </div>
+        <div class="vehicle-grid">
+          <article class="vehicle">
+            <div class="vehicle-photo"><div><span>🚑</span><strong>Small Ambulance</strong><small>Your vehicle photo will be added here</small></div></div>
+            <h3>Small Ambulance</h3><p>Small ambulance option for suitable patient transfers and city journeys.</p>
+          </article>
+          <article class="vehicle">
+            <div class="vehicle-photo"><div><span>🚑</span><strong>Large Ambulance</strong><small>Your vehicle photo will be added here</small></div></div>
+            <h3>Large Ambulance</h3><p>Large ambulance option for patient transfers where additional space may be required.</p>
+          </article>
+          <article class="vehicle">
+            <div class="vehicle-photo"><div><span>✚</span><strong>Specialized Ambulance</strong><small>Add ICU / ventilator vehicle photo if available</small></div></div>
+            <h3>Specialized Facilities</h3><p>Ask our team about ICU, ventilator and oxygen facility availability for your journey.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="offices">
+      <div class="container">
+        <div class="coverage">
+          <div>
+            <span class="kicker" style="color:#ffb8bc">Service Coverage</span>
+            <h2>Serving Islamabad, Rawalpindi, Mianwali & All Pakistan</h2>
+            <p>Our service coordination covers these key areas and long-distance destinations across Pakistan. Call to confirm pickup availability for your location.</p>
+            <div class="city-pills"><span>Islamabad</span><span>Rawalpindi</span><span>Mianwali</span><span>All Pakistan</span></div>
+          </div>
+          <a class="btn btn-white" href="tel:+923041936637">Check Availability</a>
+        </div>
+        <div class="section-head" style="margin-top:52px">
+          <span class="kicker">Our Locations</span>
+          <h2 class="section-title">Head Office & Service Points</h2>
+          <p>Contact us to confirm the nearest available ambulance and the exact pickup arrangement.</p>
+        </div>
+        <div class="office-grid">
+          <article class="office"><span class="office-tag">Head Office</span><h3>Islamabad</h3><p>Islamabad head office and service coordination.</p><p class="office-note">Call for exact office address and ambulance availability.</p></article>
+          <article class="office"><span class="office-tag">Service Point</span><h3>Rawalpindi – Holy Family Area</h3><p>Service coordination in the vicinity of Holy Family Hospital, Rawalpindi.</p><p class="office-note">Call to confirm the exact pickup point.</p></article>
+          <article class="office"><span class="office-tag">Service Point</span><h3>Rawalpindi – Saddar / MH Area</h3><p>Service coordination in the vicinity of MH, Saddar, Rawalpindi.</p><p class="office-note">Call to confirm the exact pickup point.</p></article>
+          <article class="office"><span class="office-tag">Head Office</span><h3>Mianwali</h3><p>Mianwali head office and service coordination.</p><p class="office-note">Call for exact office address and ambulance availability.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-layout">
+        <div>
+          <span class="kicker">About Us</span>
+          <h2>About Private Ambulance Service</h2>
+          <p>Private Ambulance Service provides ambulance booking and patient transportation coordination for people who need to travel to a hospital, return home or transfer between cities.</p>
+          <p>We serve Islamabad, Rawalpindi and Mianwali, and coordinate long-distance journeys across Pakistan. Our ambulance options may include small and large vehicles, AC and non-AC options, oxygen, ICU and ventilator facilities, depending on availability and the patient's requirements.</p>
+          <p>For every booking, please tell us the patient's condition, pickup location, destination and any required medical facilities so our team can discuss a suitable available option.</p>
+          <div class="about-points"><div>✓ 24/7 Contact</div><div>✓ Local Transfers</div><div>✓ Long-Distance Travel</div><div>✓ Call & WhatsApp Booking</div></div>
+        </div>
+        <aside class="about-card">
+          <div class="big">24/7</div>
+          <h3>Contact Our Team</h3>
+          <p>For ambulance availability, booking details and patient transfer arrangements, call or WhatsApp our team.</p>
+          <a class="btn btn-white" href="tel:+923041936637">Call 0304-1936637</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container">
+        <h2>Need an Ambulance?</h2>
+        <p>Call or WhatsApp us to discuss your pickup location, destination and patient requirements.</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-red" href="tel:+923041936637">☎ Call Now</a>
+          <a class="btn btn-green" href="https://wa.me/923041936637" target="_blank" rel="noopener">WhatsApp Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>PRIVATE AMBULANCE SERVICE</strong><p>24/7 Private Ambulance & Patient Transportation · All Pakistan</p><p>© <span id="year"></span> Private Ambulance Service. All rights reserved.</p></div>
+      <div class="footer-links"><a href="#home">Home</a><a href="#facilities">Facilities</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+    </div>
+  </footer>
+
+  <div class="floating-contact" aria-label="Quick contact buttons">
+    <a class="floating-call" href="tel:+923041936637" aria-label="Call now" title="Call Now">☎</a>
+    <a class="floating-wa" href="https://wa.me/923041936637" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">◉</a>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('navLinks');
+      const button = document.querySelector('.menu-toggle');
+      const isOpen = menu.classList.toggle('open');
+      button.setAttribute('aria-expanded', String(isOpen));
+      button.textContent = isOpen ? '×' : '☰';
+    }
+    function closeMenu() {
+      const menu = document.getElementById('navLinks');
+      const button = document.querySelector('.menu-toggle');
+      menu.classList.remove('open');
+      button.setAttribute('aria-expanded', 'false');
+      button.textContent = '☰';
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
