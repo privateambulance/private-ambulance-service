@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://privateambulance.github.io/private-ambulance-service/sitemap.xml
